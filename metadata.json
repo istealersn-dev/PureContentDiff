@@ -1,0 +1,5 @@
+{
+  "name": "PureContent Diff",
+  "description": "A sleek, user-friendly tool to compare the text content of two HTML files, ignoring tags and attributes.",
+  "requestFramePermissions": []
+}
